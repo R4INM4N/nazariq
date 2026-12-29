@@ -304,7 +304,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       return { error: 'Password reset emails require a connected Supabase project.' };
     }
     const { error } = await supabase.auth.resetPasswordForEmail(email.trim(), {
-      redirectTo: `${window.location.origin}/login`,
+      redirectTo: `${window.location.origin}${import.meta.env.BASE_URL}login`,
     });
     if (error) return { error: error.message };
     notify('Password reset link sent to your email.');

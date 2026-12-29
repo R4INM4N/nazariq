@@ -63,7 +63,7 @@ const AppRoutes: React.FC = () => {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <AppProvider>
         <AppRoutes />
         <ToastContainer />

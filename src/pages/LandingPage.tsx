@@ -90,7 +90,7 @@ export const LandingPage: React.FC = () => {
             </div>
 
             <div className="hero-media">
-              <img src="/hero-architecture.jpg" alt="Architectural light lines symbolizing clarity and structured market insight" />
+              <img src={`${import.meta.env.BASE_URL}hero-architecture.jpg`} alt="Architectural light lines symbolizing clarity and structured market insight" />
               <div className="hero-media-caption">
                 <div>
                   <div style={{ fontSize: 10.5, textTransform: 'uppercase', letterSpacing: '0.07em', color: '#8ea1b5', marginBottom: 4 }}>Business Model</div>
